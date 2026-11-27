@@ -74,7 +74,6 @@ in
 
 
 
-
   fonts.fontconfig.enable = true;
 
   # The home.packages option allows you to install Nix packages into your
@@ -96,7 +95,8 @@ in
     nerd-fonts.iosevka
     nerd-fonts.jetbrains-mono
     nerd-fonts.envy-code-r
-typst
+    typst
+    nextcloud-client
     # # You can also create simple shell scripts directly inside your
     # # configuration. For example, this adds a command 'my-hello' to your
     # # environment:
@@ -274,14 +274,14 @@ LOCAL_PASSWORD=$(bw get password  89b6f4f0-e2ad-4bbb-95f8-b1a601383065 --session
     desktop.enable = true;
     #desktop.dunst = true;
     desktop.waybar = false;
-    desktop.niri.enable = true;
+    desktop.niri.enable = false;
     desktop.wayland.notifications = "dunst";
     desktop.wayland.swww.enable = false;
     desktop.wayland.wpaperd.enable = false;
     desktop.wayland.caelestia.enable = false;
     desktop.wayland.ax-shell.enable = false;
 
-    desktop.gnome.enable = false;
+    desktop.gnome.enable = true;
 
     applications.cli.emacs.enable = true;
 

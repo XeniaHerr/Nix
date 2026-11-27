@@ -246,25 +246,12 @@ STATUS=$(hyprctl monitors -j | jq '.[] | select(.name == "HDMI-A-1") | .mirrorOf
 
         monitor = [
 
-          {
-            output = left_mon;
-            mode = "preferred";
-            position = "1200x0";
-            scale = 1;
-            transform = 1;
-          }
 
-          {
-            output = center_mon;
-            mode = "preferred";
-            position = "2280x0";
-            scale = 1;
-          }
-          { output = right_mon;
-            mode = "preferred";
-            position = "4840x0";
-            scale = 1;
-          }
+        {output = "eDP-1";
+        mode = "preferred";
+        scale = 1;
+        }
+
 
         ];
 

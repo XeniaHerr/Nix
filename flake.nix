@@ -11,7 +11,10 @@
 
   };
   inputs = {
-
+  nix4nvchad = {
+      url = "github:nix-community/nix4nvchad";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     my-bar = {
       url = "github:XeniaHerr/niri-quickshell";
@@ -128,6 +131,8 @@
           modules = [ 
             (import ./home/xenia.nix)
             (import ./modules)
+
+          inputs.nix4nvchad.homeManagerModules.default
             inputs.caelestia.homeManagerModules.default
 #            inputs.sops-nix.homeManagerModules.default
             #            inputs.ax-shell.homeManagerModules.default

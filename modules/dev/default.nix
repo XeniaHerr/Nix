@@ -40,6 +40,8 @@ options = {
                                                   py-Packages.manim
                                                   py-Packages.manim-slides
                                                   py-Packages.typst
+                                                  py-Packages.pyside6
+                                                  py-Packages.mpmath
                                                 ])      )
       basedpyright
       lean4
@@ -61,6 +63,7 @@ options = {
       #Haskell stuff
       ghc
       haskell-language-server
+      bash-language-server
       cabal-cli
       
 
